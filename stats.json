@@ -4,10 +4,10 @@
   "dangerous_detected": 58,
   "watched_wallets": 0,
   "display": {
-    "mode": "hidden",
-    "label": null,
-    "value": null
+    "mode": "coverage",
+    "label": "Scam patterns monitored",
+    "value": 29
   },
-  "generated_at": "2026-11-29T16:00:40.481Z",
+  "generated_at": "2026-11-29T16:50:00.901Z",
   "updated_date": "2026-11-29"
 }
