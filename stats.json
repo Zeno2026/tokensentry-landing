@@ -1,13 +1,13 @@
 {
-  "checks_total": 57,
+  "checks_total": 59,
   "users_total": 7,
-  "dangerous_detected": 56,
+  "dangerous_detected": 58,
   "watched_wallets": 0,
   "display": {
     "mode": "hidden",
     "label": null,
     "value": null
   },
-  "generated_at": "2026-11-29T03:00:40.481Z",
+  "generated_at": "2026-11-29T04:00:40.481Z",
   "updated_date": "2026-11-29"
 }
