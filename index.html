@@ -379,7 +379,7 @@
           <h3>Free</h3>
           <div class="price-amount">$0 <span>/ forever</span></div>
           <ul>
-            <li>20 checks per day</li>
+            <li>5 checks per day</li>
             <li>1 watched wallet</li>
             <li>Inline mode</li>
             <li>Daily briefing</li>
@@ -439,6 +439,10 @@
             el.classList.add('visible');
           } else if (stats.display.mode === 'status') {
             txt.textContent = stats.display.label || 'Live protection active';
+            el.classList.add('visible');
+          } else if (stats.display.mode === 'coverage' && stats.display.value) {
+            txt.textContent = stats.display.value + ' ' +
+              (stats.display.label || 'scam patterns monitored').toLowerCase();
             el.classList.add('visible');
           }
           // mode === 'hidden' -> stays invisible, no number shown
