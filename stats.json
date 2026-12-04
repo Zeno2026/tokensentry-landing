@@ -1,6 +1,6 @@
 {
   "checks_total": 90,
-  "users_total": 8,
+  "users_total": 9,
   "dangerous_detected": 86,
   "watched_wallets": 0,
   "display": {
@@ -8,6 +8,6 @@
     "label": "Scam patterns monitored",
     "value": 29
   },
-  "generated_at": "2026-12-04T08:00:40.482Z",
+  "generated_at": "2026-12-04T12:00:40.488Z",
   "updated_date": "2026-12-04"
 }
