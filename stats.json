@@ -1,13 +1,13 @@
 {
-  "checks_total": 142,
+  "checks_total": 145,
   "users_total": 10,
-  "dangerous_detected": 138,
+  "dangerous_detected": 141,
   "watched_wallets": 0,
   "display": {
     "mode": "status",
     "label": "Live protection active",
     "value": null
   },
-  "generated_at": "2026-12-11T13:00:40.483Z",
+  "generated_at": "2026-12-11T21:00:40.487Z",
   "updated_date": "2026-12-11"
 }
